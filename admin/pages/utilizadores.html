@@ -3,14 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard administrativo · Academia</title>
+  <title>Gestão de utilizadores · Academia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../style/utilizadores.css">
 </head>
 <body>
 
-  <!-- Ícones (definidos uma vez e reutilizados com <use>) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.3c2.2.7 3.5 2.6 3.5 5.7"/></symbol>
@@ -27,11 +26,9 @@
 
   <div class="layout">
 
-    <!-- Controlo do menu em ecrãs pequenos (checkbox escondida + fundo escuro clicável) -->
     <input type="checkbox" id="menu-toggle" class="menu-toggle">
     <label for="menu-toggle" class="overlay"></label>
 
-    <!-- ===== BARRA LATERAL ===== -->
     <aside class="sidebar">
       <div class="brand">
         <strong>ACADEMIA</strong>
@@ -40,8 +37,8 @@
 
       <p class="nav-label">ADMINISTRADOR</p>
       <nav class="nav">
-        <a href="index.html" class="nav-item active"><svg><use href="#i-grid"/></svg>Visão geral</a>
-        <a href="utilizadores.html" class="nav-item"><svg><use href="#i-users"/></svg>Utilizadores</a>
+        <a href="index.html" class="nav-item"><svg><use href="#i-grid"/></svg>Visão geral</a>
+        <a href="utilizadores.html" class="nav-item active"><svg><use href="#i-users"/></svg>Utilizadores</a>
         <a href="#" class="nav-item"><svg><use href="#i-book"/></svg>Cursos e estágios</a>
         <a href="#" class="nav-item"><svg><use href="#i-book"/></svg>Disciplinas</a>
         <a href="#" class="nav-item"><svg><use href="#i-users"/></svg>Turmas</a>
@@ -61,12 +58,11 @@
       </div>
     </aside>
 
-    <!-- ===== CONTEÚDO ===== -->
     <div class="main">
 
       <header class="topbar">
         <label for="menu-toggle" class="menu-btn" aria-label="Menu"><svg><use href="#i-menu"/></svg></label>
-        <span class="topbar-title">Dashboard administrativo</span>
+        <span class="topbar-title">Gestão de utilizadores</span>
 
         <div class="topbar-right">
           <label class="search">
@@ -74,198 +70,152 @@
             <input type="search" placeholder="Pesquisar na plataforma...">
           </label>
           <button class="icon-btn" aria-label="Notificações"><svg><use href="#i-bell"/></svg></button>
-          <span class="avatar">MS</span>
+          <span class="avatar">CP</span>
           <div class="user">
-            <strong>Maria Silva</strong>
+            <strong>Chef Paulo </strong>
             <span>Administrador ⌄</span>
           </div>
         </div>
       </header>
 
       <main class="content">
-        <p class="breadcrumb">Início / Administrador / Dashboard administrativo</p>
+        <p class="breadcrumb">Início / Administrador / Gestão de utilizadores</p>
 
         <div class="page-head">
           <div>
-            <h1>Dashboard administrativo</h1>
+            <h1>Gestão de utilizadores</h1>
             <p class="muted">Organize a instituição com informação sempre à mão.</p>
           </div>
-          <a href="#" class="btn">Ver relatórios</a>
+          <a href="#" class="btn">Adicionar Utilizador</a>
         </div>
 
-        <p class="date">Segunda-feira, 07 de Dezembro de 2026 &nbsp;•&nbsp; Ano lectivo 2026/2027</p>
-
-        <!-- Cartões de estatísticas -->
         <section class="stats">
           <article class="card stat">
-            <span class="label">Total de formandos</span>
-            <strong class="value">1 248</strong>
-            <small class="good">↑ 8,2% face ao mês anterior</small>
+            <span class="label">Utilizadores</span>
+            <strong class="value">1 302</strong>
+            <small class="good">Ano lectivo 2026/2027</small>
           </article>
           <article class="card stat">
-            <span class="label">Total de professores</span>
-            <strong class="value">48</strong>
-            <small class="good">4 novos neste trimestre</small>
+            <span class="label">Contas activas</span>
+            <strong class="value">1 286</strong>
+            <small class="good">Ano lectivo 2026/2027</small>
           </article>
           <article class="card stat">
-            <span class="label">Cursos activos</span>
-            <strong class="value">12</strong>
-            <small class="good">8 estágios em curso</small>
-          </article>
-          <article class="card stat">
-            <span class="label">Total de turmas</span>
-            <strong class="value">36</strong>
-            <small class="good">Manhã · Tarde · Pós-laboral</small>
-          </article>
-          <article class="card stat">
-            <span class="label">Total de matrículas</span>
-            <strong class="value">1 496</strong>
-            <small class="good">64 novas em Dezembro</small>
-          </article>
-          <article class="card stat">
-            <span class="label">Taxa geral de assiduidade</span>
-            <strong class="value">92,4%</strong>
-            <small class="good">↑ 2,1 pontos percentuais</small>
+            <span class="label">Acessos pendentes</span>
+            <strong class="value">16</strong>
+            <small class="good">Ano lectivo 2026/2027</small>
           </article>
         </section>
 
-        <!-- Gráficos -->
-        <section class="grid-2">
+      
+        <section class="card table-card">
+          <div class="table-head">
+            <h2>Utilizadores</h2>
+            <span class="muted small">6 de 1302 registos</span>
+          </div>
 
-          <!-- Gráfico de barras (altura = valor / 380) -->
-          <article class="card">
-            <h2>Evolução das matrículas</h2>
-            <div class="chart-area">
-              <div class="chart-cols">
-                <div class="bar" style="height: 42.6%"></div>
-                <div class="bar" style="height: 51.1%"></div>
-                <div class="bar" style="height: 57.4%"></div>
-                <div class="bar" style="height: 64.2%"></div>
-                <div class="bar" style="height: 73.7%"></div>
-                <div class="bar" style="height: 81.6%"></div>
-              </div>
-            </div>
-            <div class="chart-labels">
-              <div><span>Jul</span><strong>162</strong></div>
-              <div><span>Ago</span><strong>194</strong></div>
-              <div><span>Set</span><strong>218</strong></div>
-              <div><span>Out</span><strong>244</strong></div>
-              <div><span>Nov</span><strong>280</strong></div>
-              <div><span>Dez</span><strong>310</strong></div>
-            </div>
-          </article>
+          <form class="filters">
+            <label class="field field-grow">
+              <span>Pesquisa</span>
+              <input type="search" placeholder="Pesquisar...">
+            </label>
+            <label class="field">
+              <span>Perfil</span>
+              <select>
+                <option>Todos</option>
+                <option>Formando</option>
+                <option>Professor</option>
+                <option>Administrador</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Estado</span>
+              <select>
+                <option>Todos</option>
+                <option>Activa</option>
+                <option>Pendente</option>
+                <option>Inactiva</option>
+              </select>
+            </label>
+            <button type="submit" class="btn-outline">Filtrar</button>
+            <button type="reset" class="btn-outline">Limpar</button>
+          </form>
 
-          <!-- Gráfico de linha (posição do ponto = valor em %) -->
-          <article class="card">
-            <h2>Assiduidade mensal</h2>
-            <div class="chart-area">
-              <svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none">
-                <polyline points="8.3,14 25,11 41.7,12 58.3,9 75,10 91.7,7.6"/>
-              </svg>
-              <span class="dot-point" style="left: 8.3%;  bottom: 86%"></span>
-              <span class="dot-point" style="left: 25%;   bottom: 89%"></span>
-              <span class="dot-point" style="left: 41.7%; bottom: 88%"></span>
-              <span class="dot-point" style="left: 58.3%; bottom: 91%"></span>
-              <span class="dot-point" style="left: 75%;   bottom: 90%"></span>
-              <span class="dot-point" style="left: 91.7%; bottom: 92.4%"></span>
-            </div>
-            <div class="chart-labels">
-              <div><span>Jul</span><strong>86%</strong></div>
-              <div><span>Ago</span><strong>89%</strong></div>
-              <div><span>Set</span><strong>88%</strong></div>
-              <div><span>Out</span><strong>91%</strong></div>
-              <div><span>Nov</span><strong>90%</strong></div>
-              <div><span>Dez</span><strong>92,4%</strong></div>
-            </div>
-          </article>
-        </section>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nome completo</th>
+                  <th>Email</th>
+                  <th>Perfil</th>
+                  <th>Data de registo</th>
+                  <th>Estado</th>
+                  <th>Acções</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ana Costa</td>
+                  <td>ana.costa@email.com</td>
+                  <td>Formando</td>
+                  <td>12 Set 2026</td>
+                  <td><span class="badge">Activa</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+                <tr>
+                  <td>Paulo Mendes</td>
+                  <td>paulo.mendes@academia.ao</td>
+                  <td>Professor</td>
+                  <td>02 Set 2026</td>
+                  <td><span class="badge">Activa</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+                <tr>
+                  <td>Maria Silva</td>
+                  <td>maria.silva@academia.ao</td>
+                  <td>Administrador</td>
+                  <td>01 Set 2026</td>
+                  <td><span class="badge">Activa</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+                <tr>
+                  <td>Bruno Manuel</td>
+                  <td>bruno.manuel@email.com</td>
+                  <td>Formando</td>
+                  <td>18 Set 2026</td>
+                  <td><span class="badge">Activa</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+                <tr>
+                  <td>Carla Santos</td>
+                  <td>carla.santos@email.com</td>
+                  <td>Formando</td>
+                  <td>22 Out 2026</td>
+                  <td><span class="badge pending">Pendente</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+                <tr>
+                  <td>Daniel Lopes</td>
+                  <td>daniel.lopes@email.com</td>
+                  <td>Formando</td>
+                  <td>14 Set 2026</td>
+                  <td><span class="badge inactive">Inactiva</span></td>
+                  <td class="actions"><a href="#">Ver</a> · <a href="#">Editar</a> · <a href="#">···</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-        <!-- Formandos por curso + Presenças -->
-        <section class="grid-2 align-start">
-          <article class="card">
-            <h2>Formandos por curso</h2>
-            <ul class="courses">
-              <li>
-                <span>Técnico de Informática · 128</span>
-                <div class="progress"><span style="width: 72%"></span></div>
-              </li>
-              <li>
-                <span>Gestão Empresarial · 96</span>
-                <div class="progress"><span style="width: 54%"></span></div>
-              </li>
-              <li>
-                <span>Electricidade Industrial · 84</span>
-                <div class="progress"><span style="width: 47%"></span></div>
-              </li>
-              <li>
-                <span>Outros 9 cursos · 940</span>
-                <div class="progress"><span style="width: 100%"></span></div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h2>Presenças e faltas</h2>
-            <p class="big-number">92,4%</p>
-            <p class="muted small">de participação nas aulas realizadas este mês</p>
-            <div class="split-bar">
-              <span class="present" style="flex: 11088"></span>
-              <span class="absent" style="flex: 912"></span>
-            </div>
-            <p class="legend">
-              <span><i class="dot"></i>Presenças: 11 088</span>
-              <span><i class="dot"></i>Faltas: 912</span>
-            </p>
-          </article>
-        </section>
-
-        <!-- Aulas + Actividades -->
-        <section class="grid-2">
-          <article class="card">
-            <h2>Próximas aulas</h2>
-            <ul class="list">
-              <li>
-                <div>
-                  <strong>08:00 · Programação Web</strong>
-                  <small>TI-26A · Paulo Mendes · Lab. 02</small>
-                </div>
-                <span class="badge">Em curso</span>
-              </li>
-              <li>
-                <div>
-                  <strong>10:15 · Base de Dados</strong>
-                  <small>TI-26B · Sofia Almeida · Lab. 01</small>
-                </div>
-                <span class="badge">Agendada</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h2>Actividades e últimas matrículas</h2>
-            <ul class="list">
-              <li>
-                <div>
-                  <strong>Ana Costa · MAT-2026-001</strong>
-                  <small>Matriculada em Técnico de Informática</small>
-                </div>
-                <span class="badge">Activa</span>
-              </li>
-              <li>
-                <div>
-                  <strong>Maria Silva corrigiu uma presença</strong>
-                  <small>Há 12 minutos · Justificação validada</small>
-                </div>
-                <span class="badge">Registado</span>
-              </li>
-            </ul>
-          </article>
-        </section>
-
-        <!-- Alertas -->
-        <section class="card">
-          <h2>Alertas importantes</h2>
-          <p class="alert">⚠ 3 turmas com assiduidade abaixo de 75%. Reveja os relatórios para acompanhar os formandos.</p>
+          <div class="table-foot">
+            <span class="muted small">A mostrar 1–6 &nbsp;•&nbsp; 10 por página</span>
+            <nav class="pagination">
+              <a href="#">‹ Anterior</a>
+              <a href="#" class="current">[1]</a>
+              <a href="#">2</a>
+              <a href="#">3</a>
+              <a href="#">Seguinte ›</a>
+            </nav>
+          </div>
         </section>
       </main>
     </div>
