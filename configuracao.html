@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="configuracao.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo">
+                <h2>SGAP</h2>
+                <span>GESTÃO ACADÉMICA</span>
+            </div>
+
+            <div class="menu">
+                <h4>Administração</h4>
+                <nav>
+                    <a href="#">Visão geral</a>
+                    <a href="#">Utilizadores</a>
+                    <a href="#">Cursos e formação</a>
+                    <a href="#">Disciplinas</a>
+                    <a href="#">Turmas</a>
+                    <a href="#">Matrículas</a>
+                    <a href="#">Horários</a>
+                    <a href="#">Aulas</a>
+                    <a href="#">Assiduidade</a>
+                    <a href="#">Corrigir presenças</a>
+                    <a href="#">Relatórios</a>
+                    <a href="#">Auditorias</a>
+                    
+                    <a href="#" class="active">configurações</a>
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+                <a href="#">O meu perfil</a>
+                <a href="#">Terminar sessão</a>
+            </div>
+        </aside>
+
+        <div class="workspace">
+            <header class="header">
+                <div class="header-left">
+                    <button id="toggleSidebar">☰</button>
+                    <span>Configurações do sistema</span>
+                </div>
+
+                <div class="header-right">
+                    <input type="search" placeholder="Pesquisar na plataforma...">
+                    <button>♧</button>
+                    <button>✉</button>
+
+                    <div class="user">
+                        <span>MS</span>
+                        <div>
+                            <strong>Maria Silva</strong>
+                            <small>Administradora</small>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main">
+                <div class="breadcrumb">
+                    Início/Administrador/Configurações do sistema
+                </div>
+
+                <div class="page-heading">
+                    <div>
+                        <h1>Configurações do sistema</h1>
+
+                        <p>Organize e personalize as informações do seu sistema.</p>
+                    </div>
+
+                    <button class="btn-save">Guardar alterações</button>
+                </div>
+
+                <div class="definicoes-container">
+                    <aside class="definicoes-menu">
+                        <h3>Configurações</h3>
+                        <button class="selected" data-section="instituicao">Informações da instituição</button>
+
+                        <button data-section="identidade">Identidade Visual</button>
+                        <button data-section="perfis">Gestão de perfis</button>
+                        <button data-section="permissoes">Permissões</button>
+                        <button data-section="notificacoes">Notificações</button>
+                        <button data-section="seguranca">Segurança</button>
+                        <button data-section="preferencias">Preferêcias gerais</button>
+                    </aside>
+
+                    <section class="definicoes-content" id="definicoescontent">
+                        <div class="content-section active" id="instituicao">
+                            <h2>Informações da instituição</h2>
+
+                            <form action="">
+                                <div class="form-group">
+                                    <label for="Nome">Nome da instituição</label>
+
+                                    <input type="text" placeholder="Nome da instituição">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email institucional</label>
+
+                                    <input type="email" placeholder="email@gmail.ao">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contacto">Contacto</label>
+                                    <input type="tel" placeholder="+244 900 222 210">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="morada">Mordada</label>
+                                    <input type="text" placeholder="Endereço da instituição">
+                                </div>
+
+                                <small>As alterações serão aplicadas à instituição após guardar.</small>
+                            </form>
+                        </div>
+
+                        <div class="content-section" id="identidade">
+                            <h2>Identidade Visual</h2>
+                            <p>Personalize a aparência do sistema.</p>
+                        </div>
+
+                         <div class="content-section" id="perfis">
+                            <h2>Gestão de perfis</h2>
+                            <p>Organize os perfis dos utilizadores.</p>
+                        </div>
+
+                        <div class="content-section" id="permissoes">
+                            <h2>Permissões</h2>
+                            <p>Defina as permissões de acesso.</p>
+
+                        </div> 
+
+                         <div class="content-section" id="notificacoes">
+                            <h2>Notificações</h2>
+                            <p>Configure as notificações do sistema.</p>
+                        </div>
+
+                         <div class="content-section" id="seguranca">
+                            <h2>Segurança</h2>
+
+                            <p>Gerencie as opções de segurança.</p>
+
+                        </div>
+
+                        <div class="content-section" id="preferencias">
+                            <h2>Preferências gerais</h2>
+                            <p>Personalize as preferências gerais.</p>
+                        </div>
+
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
+<script src="configuracao.js"></script>
