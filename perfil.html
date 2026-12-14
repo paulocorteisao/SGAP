@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil do utilizador</title>
+  <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <h2>ACADEMIA</h2>
+      <span>GESTÃO DE UTILIZADORES</span>
+    </div>
+
+    <div class="sidebar-section">
+      <p class="section-label">MENU LATERAL</p>
+      <div class="nav-item active"><span class="nav-icon">▦</span> Painel de início</div>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="nav-item"><span class="nav-icon">♟</span> Meu perfil</div>
+      <div class="nav-item"><span class="nav-icon">⇥</span> Terminar sessão</div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <div class="page-heading"><span class="hamburger">☰</span><strong>Perfil do utilizador</strong></div>
+      <div class="topbar-right">
+        <div class="search">
+          <label for="search">Pesquisa global</label>
+          <input id="search" type="text" placeholder="Pesquisar na plataforma...">
+        </div>
+        <span class="notification">♧</span>
+        <span class="language">eng</span>
+        <div class="account">
+          <strong>Maria Fernanda Silva</strong>
+          <small>ADMINISTRADOR</small>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="breadcrumb">INÍCIO / A MINHA CONTA / PERFIL DO UTILIZADOR</div>
+
+      <div class="title-row">
+        <div>
+          <h1>Perfil do utilizador</h1>
+          <p>Consulte e actualize as informações pessoais e de conta.</p>
+        </div>
+        <button type="button" class="edit-button">Editar Perfil</button>
+      </div>
+
+      <section class="profile-summary card">
+        <div class="avatar">MS</div>
+        <div class="profile-info">
+          <h2>Maria Fernanda Silva</h2>
+          <p>maria.silva@academia.ao</p>
+          <span class="status">✓ Conta activa</span>
+        </div>
+      </section>
+
+        <div class="details-grid">
+        <section class="card detail-card">
+          <h3>Dados pessoais</h3>
+          <div class="field">
+            <label>Nome completo</label>
+            <input type="text" value="Maria Fernanda Silva" >
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" value="maria.silva@academia.ao" >
+          </div>
+          <div class="field">
+            <label>Contacto telefónico</label>
+            <input type="text" value="+244 923 456 789" >
+          </div>
+          <div class="field">
+            <label>Número de identificação</label>
+            <input type="text" value="00612 794 4327" >
+          </div>
+        </section>
+
+        <section class="card detail-card">
+          <h3>Informações de conta</h3>
+          <div class="field">
+            <label>Perfil de acesso</label>
+            <input type="text" value="Administrador" >
+          </div>
+          <div class="field">
+            <label>Data de registo</label>
+            <input type="text" value="12 de Setembro de 2025" >
+          </div>
+          <div class="field">
+            <label>Estado da conta</label>
+            <input type="text" value="Activa" >
+          </div>
+          <div class="field">
+            <label>Último acesso</label>
+            <input type="text" value="09 Dez 2025, 07:40" >
+          </div>
+        </section>
+      </div>
+
+      <section class="card password-card">
+        <h3>Alteração de palavra-passe</h3>
+        <div class="password-grid">
+          <div class="field">
+            <label>Palavra-passe actual</label>
+            <input type="password" value="password" >
+          </div>
+          <div class="field">
+            <label>Nova palavra-passe</label>
+            <input type="password" value="password" >
+          </div>
+          <div class="field">
+            <label>Confirmar palavra-passe</label>
+            <input type="password" value="password" >
+          </div>
+        </div>
+        <p class="hint">A palavra-passe deve ter 8 caracteres, incluindo letras e números.</p>
+        <button type="submit" class="save-button">Actualizar palavra-passe</button>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
