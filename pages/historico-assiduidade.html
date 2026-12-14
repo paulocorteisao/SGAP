@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="pt">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Histórico de assiduidade | SGAP</title>
-    <link rel="stylesheet" href="../styles/components.css">
-    <script defer src="../src/components.js"></script>
+    <link rel="stylesheet" href="/styles/components.css" />
+    <script defer src="/src/components.js"></script>
   </head>
   <body>
     <div data-sidebar></div>
@@ -15,79 +15,57 @@
         <div class="page-heading">
           <div>
             <h1>Histórico de assiduidade</h1>
-            <p class="muted">
-              Consulte e analise os registos de presença.
-            </p>
+            <p class="muted">Consulte e analise os registos de presença.</p>
           </div>
-          <button class="btn primary" type="button">⇩ Exportar Relatório</button>
+          <button class="btn primary" type="button">
+            ⇩ Exportar Relatório
+          </button>
         </div>
         <div class="stats three">
           <article class="card">
-            <p class="stat-label">
-              Total de registos
-            </p>
-            <p class="stat-value">
-              1.284
-            </p>
-            <p class="stat-note">
-              No período selecionado
-            </p>
+            <p class="stat-label">Total de registos</p>
+            <p class="stat-value">1.284</p>
+            <p class="stat-note">No período selecionado</p>
           </article>
           <article class="card">
-            <p class="stat-label">
-              Total de presenças
-            </p>
-            <p class="stat-value positive">
-              1.126
-            </p>
-            <p class="stat-note">
-              87,7% dos registos
-            </p>
+            <p class="stat-label">Total de presenças</p>
+            <p class="stat-value positive">1.126</p>
+            <p class="stat-note">87,7% dos registos</p>
           </article>
           <article class="card">
-            <p class="stat-label">
-              Percentagem de assiduidade
-            </p>
-            <p class="stat-value">
-              87,7%
-            </p>
-            <p class="stat-note">
-              No período selecionado
-            </p>
+            <p class="stat-label">Percentagem de assiduidade</p>
+            <p class="stat-value">87,7%</p>
+            <p class="stat-note">No período selecionado</p>
           </article>
         </div>
         <div class="analysis">
           <article class="card">
             <h2 class="section-title">Análise de assiduidade</h2>
-            <p class="muted">
-              Distribuição diária no período
-            </p>
+            <p class="muted">Distribuição diária no período</p>
             <div class="bar-chart">
-              <i class="bar" style="height:60%"><span>Seg</span></i>
-              <i class="bar" style="height:82%"><span>Ter</span></i>
-              <i class="bar" style="height:70%"><span>Qua</span></i>
-              <i class="bar" style="height:92%"><span>Qui</span></i>
-              <i class="bar" style="height:76%"><span>Sex</span></i>
+              <i class="bar" style="height: 60%"><span>Seg</span></i>
+              <i class="bar" style="height: 82%"><span>Ter</span></i>
+              <i class="bar" style="height: 70%"><span>Qua</span></i>
+              <i class="bar" style="height: 92%"><span>Qui</span></i>
+              <i class="bar" style="height: 76%"><span>Sex</span></i>
             </div>
           </article>
           <article class="card">
             <h2 class="section-title">Resumo por estado</h2>
-            <p class="muted">
-              Registos deste mês
-            </p>
+            <p class="muted">Registos deste mês</p>
             <div class="meter">
               Presente
-              <b style="width:72%"></b>
+              <b style="width: 72%"></b>
               88%
             </div>
             <div class="meter meter-negative">
               Ausente
-              <b style="width:18%"></b>
+              <b style="width: 18%"></b>
               9%
             </div>
             <div class="meter meter-caution">
               Atrasado
-              <b style="width:8%"></b>
+              <b style="width: 8%"></b>
               3%
             </div>
           </article>
@@ -104,23 +82,37 @@
           <div class="filter-grid">
             <div class="field">
               <label>Aluno</label>
-              <select><option>Todos os alunos</option><option>Ana Francisco</option></select>
+              <select>
+                <option>Todos os alunos</option>
+                <option>Ana Francisco</option>
+              </select>
             </div>
             <div class="field">
               <label>Turma</label>
-              <select><option>Todas as turmas</option><option>10.ª A</option></select>
+              <select>
+                <option>Todas as turmas</option>
+                <option>10.ª A</option>
+              </select>
             </div>
             <div class="field">
               <label>Disciplina</label>
-              <select><option>Todas as disciplinas</option><option>Matemática</option></select>
+              <select>
+                <option>Todas as disciplinas</option>
+                <option>Matemática</option>
+              </select>
             </div>
             <div class="field">
               <label>Data</label>
-              <input type="date" value="2026-12-10">
+              <input type="date" value="2026-12-10" />
             </div>
             <div class="field">
               <label>Estado</label>
-              <select><option>Todos</option><option>Presente</option><option>Ausente</option><option>Atrasado</option></select>
+              <select>
+                <option>Todos</option>
+                <option>Presente</option>
+                <option>Ausente</option>
+                <option>Atrasado</option>
+              </select>
             </div>
             <button class="btn primary" type="button">Filtrar</button>
           </div>

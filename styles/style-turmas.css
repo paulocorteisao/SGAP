@@ -1,0 +1,351 @@
+/* Estilos da tela 10: Gestão de turmas */
+
+/* ===== Paleta e base ===== */
+:root {
+  --azul: #028afb;
+  --azul-claro: #e8f4ff;
+  --preto: #000;
+  --branco: #fff;
+  --cinza-texto: #6b7280;
+  --cinza-borda: #e5e7eb;
+  --cinza-fundo: #f5f7fb;
+  --verde: #1a7f37;
+  --verde-claro: #e6f4ea;
+
+  /* faz o Bootstrap usar o azul da paleta */
+  --bs-primary: #028afb;
+  --bs-primary-rgb: 2, 138, 251;
+  --bs-body-color: #000;
+  --bs-body-font-family: 'Inter', system-ui, sans-serif;
+  --bs-link-color: #028afb;
+}
+
+body {
+  background: var(--cinza-fundo);
+  color: var(--preto);
+  font-size: 20px;
+}
+
+/* ===== Botões ===== */
+.btn-primary {
+  --bs-btn-bg: var(--azul);
+  --bs-btn-border-color: var(--azul);
+  --bs-btn-hover-bg: #0277d8;
+  --bs-btn-hover-border-color: #0277d8;
+  --bs-btn-active-bg: #0277d8;
+  --bs-btn-active-border-color: #0277d8;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 8px;
+}
+
+.btn-claro {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  color: var(--preto);
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 8px;
+}
+.btn-claro:hover {
+  background: var(--cinza-fundo);
+  border-color: var(--cinza-borda);
+  color: var(--preto);
+}
+
+/* ===== Menu lateral ===== */
+.menu-lateral {
+  --bs-offcanvas-width: 250px;
+  background: var(--branco);
+  padding: 24px 16px;
+}
+
+.menu-lateral-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding: 0 8px;
+}
+.marca {
+  color: var(--azul);
+  font-weight: 700;
+  font-size: 18px;
+}
+.marca-sub {
+  font-size: 8px;
+  color: var(--cinza-texto);
+  letter-spacing: 0.5px;
+}
+
+.btn-fechar {
+  background: none;
+  border: 0;
+  padding: 4px;
+  font-size: 16px;
+  color: var(--preto);
+}
+
+.menu-lateral-grupo {
+  font-size: 9px;
+  color: var(--cinza-texto);
+  margin: 0 8px 8px;
+}
+
+.menu-lateral-links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.menu-lateral-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: var(--preto);
+  text-decoration: none;
+  font-size: 12px;
+}
+.menu-lateral-links a:hover {
+  background: var(--cinza-fundo);
+}
+.menu-lateral-links a.ativo {
+  background: var(--azul-claro);
+  color: var(--azul);
+}
+.menu-lateral-rodape {
+  margin-top: auto;
+}
+
+/* ===== Topo ===== */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--branco);
+  padding: 14px 28px;
+}
+.btn-hamburguer {
+  background: none;
+  border: 0;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--preto);
+  padding: 0;
+}
+.topo-titulo {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.pesquisa .form-label {
+  font-size: 10px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.pesquisa .form-control {
+  width: 210px;
+  font-size: 12px;
+}
+
+.btn-sino {
+  background: none;
+  border: 0;
+  font-size: 16px;
+  color: var(--preto);
+}
+.avatar {
+  font-size: 11px;
+  font-weight: 500;
+}
+.utilizador {
+  line-height: 1.2;
+  font-size: 11px;
+}
+.utilizador small {
+  display: block;
+  font-size: 9px;
+  color: var(--cinza-texto);
+}
+
+/* ===== Conteúdo ===== */
+.conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 28px 40px;
+}
+
+.breadcrumb {
+  font-size: 10px;
+  margin-bottom: 20px;
+}
+.breadcrumb a {
+  color: var(--cinza-texto);
+  text-decoration: none;
+}
+.breadcrumb-item.active {
+  color: var(--cinza-texto);
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+.subtitulo {
+  font-size: 12px;
+  color: var(--cinza-texto);
+  margin: 0;
+}
+
+/* ===== Cartão e formulário ===== */
+.cartao {
+  background: var(--branco);
+  border-radius: 12px;
+  padding: 24px;
+}
+.cartao h2 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-size: 10px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.form-control,
+.form-select {
+  font-size: 12px;
+  padding: 11px 14px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 8px;
+}
+.form-control::placeholder {
+  color: var(--cinza-texto);
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--azul);
+  box-shadow: 0 0 0 3px rgba(2, 138, 251, 0.15);
+}
+
+.cartao-indicador {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-radius: 12px;
+  padding: 16px 20px;
+  height: 100%;
+}
+.indicador-titulo {
+  font-size: 11px;
+  color: var(--cinza-texto);
+  margin: 0 0 6px;
+}
+.indicador-numero {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.indicador-legenda {
+  font-size: 10px;
+  color: var(--verde);
+  margin: 0;
+}
+
+.cartao-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.cartao-cabecalho h2 {
+  margin: 0;
+}
+.cartao-contagem {
+  font-size: 10px;
+  color: var(--cinza-texto);
+}
+
+/* filtros acima da tabela */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.filtros .campo-pesquisa { flex: 1 1 240px; }
+.filtros .campo-curto { width: 100px; }
+
+/* tabela */
+.tabela-turmas {
+  font-size: 10px;
+  margin-bottom: 0;
+}
+.tabela-turmas th {
+  background: var(--cinza-fundo);
+  color: var(--cinza-texto);
+  font-weight: 500;
+  padding: 10px 8px;
+  border: 0;
+}
+.tabela-turmas td {
+  padding: 12px 8px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--cinza-borda);
+}
+
+.selo-activa {
+  display: inline-block;
+  background: var(--verde-claro);
+  color: var(--verde);
+  font-size: 9px;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.acoes-tabela a {
+  color: var(--azul);
+  text-decoration: none;
+}
+.acoes-tabela a:hover {
+  text-decoration: underline;
+}
+
+/* rodapé da tabela e paginação */
+.rodape-tabela {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 10px;
+}
+.rodape-tabela .contagem { color: var(--cinza-texto); }
+
+.paginacao {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.paginacao a {
+  color: var(--preto);
+  text-decoration: none;
+}
+.paginacao .pagina-actual a {
+  border: 1px solid var(--cinza-borda);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+.nota-final {
+  font-size: 10px;
+  color: var(--cinza-texto);
+  margin: 20px 0 0;
+}
