@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACADEMIA — Gestão Académica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Alternadores ocultos para trocar de tela apenas com HTML e CSS (:checked) -->
+  <input type="radio" name="tela" id="t-aulas" class="radio-tela" checked>
+  <input type="radio" name="tela" id="t-chamadas" class="radio-tela">
+  <input type="radio" name="tela" id="t-qrcode" class="radio-tela">
+
+  <div class="layout">
+    <!-- Menu lateral esquerdo -->
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <b>ACADEMIA</b>
+          <span>GESTÃO ACADÉMICA</span>
+        </div>
+        <div class="role-label">PROFESSOR/FORMADOR</div>
+        <nav class="nav">
+          <a href="#aulas">⊞ Visão geral</a>
+          <a href="#aulas">👥 Minhas turmas</a>
+          <a href="#aulas">📅 Meus horários</a>
+          <label for="t-aulas" class="aba">📖 Minhas aulas</label>
+          <label for="t-chamadas" class="aba">✓ Chamadas</label>
+          <label for="t-qrcode" class="aba">▦ QR Code</label>
+          <label for="t-chamadas" class="aba">▮ Em tempo real</label>
+          <a href="#aulas">▤ Histórico</a>
+          <a href="#aulas">▥ Relatórios</a>
+        </nav>
+      </div>
+      <div class="side-footer">
+        <a href="#aulas">👤 O meu perfil</a>
+        <a href="#aulas">↪ Terminar sessão</a>
+      </div>
+    </aside>
+
+    <!-- Coluna principal -->
+    <div class="main">
+      <header class="topbar">
+        <strong class="top-titulo">Minhas aulas</strong>
+        <div class="topbar-right">
+          <div class="pesquisa-topo">
+            <small>Pesquisa global</small>
+            <input type="search" placeholder="Pesquisar na plataforma...">
+          </div>
+          <span>🔔</span>
+          <span class="avatar">PM</span>
+          <div>
+            <b>Paulo Mendes</b>
+            <small>Professor/Formador ▾</small>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="breadcrumb">Início / Professor/Formador / Gestão Académica</div>
+
+        <!-- 1. TELA MINHAS AULAS -->
+        <section class="tela" id="sec-aulas">
+          <div class="cabecalho">
+            <div>
+              <h1>Minhas aulas</h1>
+              <p>Tudo o que precisa para acompanhar as suas turmas.</p>
+            </div>
+            <label for="t-chamadas" class="btn primary">Iniciar Chamada</label>
+          </div>
+
+          <div class="card">
+            <h2>Aulas atribuídas</h2>
+            <div class="filtros-aulas">
+              <label>Pesquisa <input type="search" placeholder="Pesquisar..."></label>
+              <label>Período <select><option>Todos</option><option>07 Dez 2026</option></select></label>
+              <label>Turma <select><option>Todos</option><option>TI-26A</option><option>TI-26B</option></select></label>
+              <label>Estado <select><option>Todos</option><option>Em curso</option><option>Agendada</option></select></label>
+              <div class="acoes-filtro">
+                <button type="button" class="btn light">Filtrar</button>
+                <button type="button" class="btn light">Limpar</button>
+              </div>
+            </div>
+
+            <div class="tabela-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Disciplina</th><th>Turma</th><th>Data</th><th>Horário</th><th>Sala</th><th>Estado</th><th>Acções</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Programação Web</td><td>TI-26A</td><td>07 Dez 2026</td><td>08:00–10:00</td><td>Lab. 02</td><td><span class="badge green">Em curso</span></td><td><label for="t-chamadas" class="link">Chamada</label></td></tr>
+                  <tr><td>Programação Web</td><td>TI-26B</td><td>07 Dez 2026</td><td>10:15–12:15</td><td>Lab. 02</td><td><span class="badge green">Agendada</span></td><td><label for="t-chamadas" class="link">Detalhes</label></td></tr>
+                  <tr><td>Sistemas de Informação</td><td>TI-26C</td><td>07 Dez 2026</td><td>14:00–16:00</td><td>Lab. 01</td><td><span class="badge green">Agendada</span></td><td><label for="t-chamadas" class="link">Detalhes</label></td></tr>
+                  <tr><td>Programação Web</td><td>TI-26D</td><td>08 Dez 2026</td><td>08:00–10:00</td><td>Lab. 02</td><td><span class="badge green">Agendada</span></td><td><label for="t-chamadas" class="link">Detalhes</label></td></tr>
+                  <tr><td>Programação Web</td><td>TI-26A</td><td>04 Dez 2026</td><td>08:00–10:00</td><td>Lab. 02</td><td><span class="badge green">Concluída</span></td><td><label for="t-chamadas" class="link">Detalhes</label></td></tr>
+                  <tr><td>Programação Web</td><td>TI-26B</td><td>03 Dez 2026</td><td>10:15–12:15</td><td>Lab. 02</td><td><span class="badge green">Concluída</span></td><td><label for="t-chamadas" class="link">Detalhes</label></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rodape-tabela">
+              <span>A mostrar 6 registos • 10 por página</span>
+              <span>‹ Anterior &nbsp; <b>1</b> &nbsp; 2 &nbsp; 3 &nbsp; Seguinte ›</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. TELA GESTÃO DE CHAMADAS -->
+        <section class="tela" id="sec-chamadas">
+          <div class="cabecalho">
+            <div>
+              <h1>Gestão de chamadas</h1>
+              <p>Tudo o que precisa para acompanhar as suas turmas.</p>
+            </div>
+            <label for="t-qrcode" class="btn primary">Iniciar Chamada</label>
+          </div>
+
+          <div class="faixa-aula">
+            <h2>Programação Web · TI-26A</h2>
+            <p>Aula 24 — Introdução ao React | 07 Dez 2026 | 08:00–10:00 | Lab. 02</p>
+          </div>
+
+          <div class="barra-estados">
+            <button type="button" class="btn light">✓ Presente</button>
+            <button type="button" class="btn light">× Ausente</button>
+            <button type="button" class="btn light">◷ Atrasado</button>
+            <button type="button" class="btn light">✓ Justificado</button>
+            <label for="t-qrcode" class="btn primary">Gerar QR Code</label>
+          </div>
+
+          <div class="card">
+            <h2>Lista de chamada</h2>
+            <div class="filtros-chamada">
+              <label class="cresce">Pesquisa <input type="search" placeholder="Pesquisar..."></label>
+              <label>Estado <select><option>Todos</option><option>Presente</option><option>Atrasado</option><option>Ausente</option><option>Justificado</option></select></label>
+              <div class="acoes-filtro">
+                <button type="button" class="btn light">Filtrar</button>
+                <button type="button" class="btn light">Limpar</button>
+              </div>
+            </div>
+
+            <div class="tabela-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Nome do formando</th><th>Número de matrícula</th><th>Estado da presença</th><th>Hora do registro</th><th>Acções</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ana Costa</td><td>MAT-2026-001</td><td><span class="badge green">Presente ▾</span></td><td>08:03</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                  <tr><td>Bruno Manuel</td><td>MAT-2026-002</td><td><span class="badge green">Presente ▾</span></td><td>08:01</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                  <tr><td>Celina Santos</td><td>MAT-2026-003</td><td><span class="badge amber">Atrasado ▾</span></td><td>08:17</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                  <tr><td>David Lopes</td><td>MAT-2026-004</td><td><span class="badge red">Ausente ▾</span></td><td>—</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                  <tr><td>Elisa Francisco</td><td>MAT-2026-005</td><td><span class="badge blue">Justificado ▾</span></td><td>07:50</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                  <tr><td>Fernando Cruz</td><td>MAT-2026-006</td><td><span class="badge green">Presente ▾</span></td><td>08:04</td><td><span class="acao-txt">Alterar estado</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rodape-tabela">
+              <span>A mostrar 6 registos • 10 por página</span>
+              <span>‹ Anterior &nbsp; <b>1</b> &nbsp; 2 &nbsp; 3 &nbsp; Seguinte ›</span>
+            </div>
+          </div>
+
+          <div class="acoes-fim">
+            <button type="button" class="btn primary">Guardar chamada</button>
+            <label for="t-qrcode" class="btn light">Acompanhar em tempo real</label>
+          </div>
+        </section>
+
+        <!-- 3. TELA GERAÇÃO E APRESENTAÇÃO DO QR CODE -->
+        <section class="tela" id="sec-qrcode">
+          <div class="cabecalho">
+            <div>
+              <h1>Geração e apresentação do QR Code</h1>
+              <p>Tudo o que precisa para acompanhar as suas turmas.</p>
+            </div>
+            <label for="t-chamadas" class="btn light">Acompanhar presenças</label>
+          </div>
+
+          <div class="faixa-aula">
+            <h2>Programação Web · TI-26A</h2>
+            <p>Aula 24 — Introdução ao React • 07 Dezembro 2026 • 08:00–10:00 • Paulo Mendes</p>
+          </div>
+
+          <div class="qr-grade">
+            <div class="card qr-esquerda">
+              <h2>Aponte a câmara para registar presença</h2>
+              <!-- Matriz visual do QR Code feita apenas com HTML e CSS -->
+              <div class="qr-matriz" aria-label="QR Code">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="qr-tempo">Válido por 01:42</div>
+              <small class="muted">Utilize o leitor de presença da sua área de formando.</small>
+            </div>
+
+            <div class="card qr-direita">
+              <h2>Sessão de presença</h2>
+              <div><span class="badge green">● Sessão activa</span></div>
+              <div class="qr-numero">26 de 28</div>
+              <small class="muted">formandos já confirmaram presença</small>
+              <button type="button" class="btn primary cheio">Gerar QR Code</button>
+              <button type="button" class="btn primary cheio">Renovar QR Code</button>
+              <label for="t-chamadas" class="btn primary cheio">Acompanhar em tempo real</label>
+              <button type="button" class="btn danger cheio">Encerrar sessão</button>
+              <p class="nota">O QR Code renova a cada 120 segundos. Ao encerrar a sessão, novos registos deixam de ser aceites.</p>
+              <p class="nota">Demonstração visual: sem validação de presença num servidor.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
