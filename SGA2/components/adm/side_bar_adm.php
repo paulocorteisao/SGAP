@@ -26,7 +26,7 @@
                     <a href="aulas.php">Aulas</a>
                     <a href="assiduidade.php">Assiduidade</a>
                     <a href="correcao_presencas.php">Corrigir presenças</a>
-                    <a href="#">Relatórios</a>
+                    <a href="relatorio.php">Relatórios</a>
                     <a href="auditoria.php">Auditorias</a>
                     <a href="configuracao.php">configurações</a>
                 </nav>
