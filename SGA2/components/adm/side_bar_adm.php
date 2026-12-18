@@ -21,7 +21,7 @@
                     <a href="cursos.php">Cursos e formação</a>
                     <a href="disciplinas.php">Disciplinas</a>
                     <a href="gestao-turmas.php">Turmas</a>
-                    <a href="#">Matrículas</a>
+                    <a href="tela.php">Matrículas</a>
                     <a href="horarios.php">Horários</a>
                     <a href="aulas.php">Aulas</a>
                     <a href="assiduidade.php">Assiduidade</a>
