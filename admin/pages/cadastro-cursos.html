@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de cursos e estágios · Academia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/cadastro-cursos.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="topbar-title">Cadastro de cursos e estágios</span>
+
+    <div class="topbar-right">
+      <label class="search">
+        <span>Pesquisa global</span>
+        <input type="search" placeholder="Pesquisar na plataforma...">
+      </label>
+      <button class="icon-btn" aria-label="Notificações">
+        <svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>
+      </button>
+      <span class="avatar">MS</span>
+      <div class="user">
+        <strong>Maria Silva</strong>
+        <span>Administrador ⌄</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <div class="page-head">
+      <div>
+        <h1>Cadastro de cursos e estágios</h1>
+        <p class="muted">Organize a instituição com informação sempre à mão.</p>
+      </div>
+      <a href="cursos.html" class="btn-outline">Voltar à listagem</a>
+    </div>
+
+
+    <section class="card">
+      <h2>Informações do curso ou estágio</h2>
+
+      <form class="form-grid">
+        <label class="field">
+          <span>Tipo de oferta *</span>
+          <select required>
+            <option>Curso</option>
+            <option>Estágio</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Nome *</span>
+          <input type="text" placeholder="Técnico de Informática" required>
+        </label>
+
+        <label class="field">
+          <span>Categoria *</span>
+          <select required>
+            <option>Tecnologia e Informática</option>
+            <option>Gestão e Administração</option>
+            <option>Indústria e Energia</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Carga horária *</span>
+          <input type="text" placeholder="960 horas" required>
+        </label>
+
+        <label class="field">
+          <span>Duração *</span>
+          <input type="text" placeholder="12 meses" required>
+        </label>
+        <label class="field">
+          <span>Modalidade *</span>
+          <select required>
+            <option>Presencial</option>
+            <option>Híbrido</option>
+            <option>Online</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Data de início *</span>
+          <input type="date" value="2026-09-12" required>
+        </label>
+        <label class="field">
+          <span>Data de término *</span>
+          <input type="date" value="2027-07-30" required>
+        </label>
+
+        <label class="field field-full">
+          <span>Estado *</span>
+          <select required>
+            <option>Activo</option>
+            <option>Em curso</option>
+            <option>Inactivo</option>
+          </select>
+        </label>
+
+        <label class="field field-full">
+          <span>Descrição *</span>
+          <input type="text" placeholder="Formação prática em programação, redes e sistemas de informação." required>
+        </label>
+
+        <!-- Upload de imagem -->
+        <div class="upload">
+          <strong>Imagem de apresentação (opcional)</strong>
+          <p>Arraste uma imagem ou seleccione do dispositivo. JPG ou PNG, até 5 MB.</p>
+          <label class="btn-outline">
+            Seleccionar imagem
+            <input type="file" accept=".jpg,.jpeg,.png" hidden>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Guardar</button>
+          <a href="cursos.html" class="btn-outline">Cancelar</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
