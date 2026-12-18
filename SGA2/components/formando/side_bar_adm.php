@@ -17,10 +17,12 @@
                 <h4>Administração</h4>
                 <nav>
                     <a href="visao-geral.php">Visão geral</a>
-                    <a href="utilizadores.php">Meu curso</a>
-                    <a href="cursos.php">Meu horário</a>
-                    <a href="tela1.php">Minha assiduidade</a>
-                    <a href="#">Histórico</a>
+                    <a href="meu-curso-estagio.php">Meu curso/estágio</a>
+                    <a href="horario.php">Meu horário</a>
+                    <a href="visao-geral.php">Marcar presença</a>
+                    <a href="assiduidade.php">Minha assiduidade</a>
+                    <a href="historico.php">Histórico</a>
+                    
                 </nav>
             </div>
 
