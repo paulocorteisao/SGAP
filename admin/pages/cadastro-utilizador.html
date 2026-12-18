@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de utilizadores · Academia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../style/cadastro-utilizador.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="topbar-title">Cadastro de utilizadores</span>
+
+    <div class="topbar-right">
+      <label class="search">
+        <span>Pesquisa global</span>
+        <input type="search" placeholder="Pesquisar na plataforma...">
+      </label>
+      <button class="icon-btn" aria-label="Notificações">
+        <svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>
+      </button>
+      <span class="avatar">MS</span>
+      <div class="user">
+        <strong>Maria Silva</strong>
+        <span>Administrador ⌄</span>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="content">
+  
+
+    <div class="page-head">
+      <div>
+        <h1>Cadastro de utilizadores</h1>
+        <p class="muted">Organize a instituição com informação sempre à mão.</p>
+      </div>
+      <a href="utilizadores.html" class="btn-outline">Voltar à listagem</a>
+    </div>
+
+    <!-- Formulário -->
+    <section class="card">
+      <h2>Dados do utilizador</h2>
+      <p class="muted small form-intro">Preencha os campos obrigatórios para criar um novo acesso.</p>
+
+      <form class="form-grid">
+        <label class="field">
+          <span>Nome completo *</span>
+          <input type="text" placeholder="Ex.: Ana Maria Costa" required>
+        </label>
+        <label class="field">
+          <span>Email *</span>
+          <input type="email" placeholder="Ex.: ana.costa@email.com" required>
+        </label>
+
+        <label class="field">
+          <span>Contacto telefónico *</span>
+          <input type="tel" placeholder="+244 9XX XXX XXX" required>
+        </label>
+        <label class="field">
+          <span>Número de identificação *</span>
+          <input type="text" placeholder="Bilhete de identidade ou passaporte" required>
+        </label>
+
+        <label class="field">
+          <span>Palavra-passe *</span>
+          <input type="password" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+        </label>
+        <label class="field">
+          <span>Confirmação da palavra-passe *</span>
+          <input type="password" placeholder="Repita a palavra-passe" minlength="8" required>
+        </label>
+
+        <label class="field">
+          <span>Perfil de acesso *</span>
+          <select required>
+            <option>Formando</option>
+            <option>Professor/Formador</option>
+            <option>Administrador</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Estado da conta *</span>
+          <select required>
+            <option>Activa</option>
+            <option>Pendente</option>
+            <option>Inactiva</option>
+          </select>
+        </label>
+
+        <p class="muted form-hint">Perfis disponíveis: Administrador · Professor/Formador · Formando</p>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Guardar</button>
+          <a href="utilizadores.html" class="btn-outline">Cancelar</a>
+        </div>
+      </form>
+    </section>
+
+    
+  </main>
+
+</body>
+</html>
