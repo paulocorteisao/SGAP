@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard do formando · Academia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== BARRA SUPERIOR ===== -->
+  <header class="topbar">
+    <span class="topbar-title">Dashboard do formando</span>
+
+    <div class="topbar-right">
+      <label class="search">
+        <span>Pesquisa global</span>
+        <input type="search" placeholder="Pesquisar na plataforma...">
+      </label>
+      <button class="icon-btn" aria-label="Notificações">
+        <svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>
+      </button>
+      <span class="avatar">AC</span>
+      <div class="user">
+        <strong>Ana Costa</strong>
+        <span>Formando ⌄</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CONTEÚDO ===== -->
+  <main class="content">
+    <p class="breadcrumb">Início / Formando / Dashboard do formando</p>
+
+    <div class="page-head">
+      <div>
+        <h1>Dashboard do formando</h1>
+        <p class="muted">Acompanhe a sua formação, aula a aula.</p>
+      </div>
+      <a href="#" class="btn">Marcar presença</a>
+    </div>
+
+    <p class="greeting">Olá, Ana. A sua próxima conquista começa hoje.</p>
+
+    <!-- Estatísticas (3 cartões) -->
+    <section class="stats stats-3">
+      <article class="card stat">
+        <span class="label">Meu curso</span>
+        <strong class="value">Informática</strong>
+        <small class="good">Técnico de Informática</small>
+      </article>
+      <article class="card stat">
+        <span class="label">Minha turma</span>
+        <strong class="value">TI-26A</strong>
+        <small class="good">Período da manhã</small>
+      </article>
+      <article class="card stat">
+        <span class="label">Taxa de assiduidade</span>
+        <strong class="value">92%</strong>
+        <small class="good">Acima do mínimo de 75%</small>
+      </article>
+    </section>
+
+    <!-- Estatísticas (2 cartões) -->
+    <section class="stats stats-2">
+      <article class="card stat">
+        <span class="label">Total de presenças</span>
+        <strong class="value">46</strong>
+        <small class="good">50 aulas realizadas</small>
+      </article>
+      <article class="card stat">
+        <span class="label">Total de faltas</span>
+        <strong class="value">4</strong>
+        <small class="good">2 atrasos incluídos nas presenças</small>
+      </article>
+    </section>
+
+    <!-- Próxima aula -->
+    <section class="card next-class">
+      <h2>A sua próxima aula</h2>
+      <p class="next-title">Programação Web</p>
+      <p class="muted small">Hoje, 08:00–10:00 &nbsp;•&nbsp; Paulo Mendes &nbsp;•&nbsp; Lab. 02 &nbsp;•&nbsp; TI-26A</p>
+      <div class="actions-row">
+        <a href="#" class="btn">Ler QR Code</a>
+        <a href="#" class="btn-outline">Ver o meu horário</a>
+      </div>
+    </section>
+
+    <!-- Horário + Notificações -->
+    <section class="grid-2">
+      <article class="card">
+        <h2>Horário de hoje</h2>
+        <ul class="list">
+          <li>
+            <div>
+              <strong>08:00–10:00 · Programação Web</strong>
+              <small>Paulo Mendes · Lab. 02</small>
+            </div>
+            <span class="badge">Agora</span>
+          </li>
+          <li>
+            <div>
+              <strong>10:15–12:15 · Base de Dados</strong>
+              <small>Sofia Almeida · Lab. 01</small>
+            </div>
+            <span class="badge">Hoje</span>
+          </li>
+          <li>
+            <div>
+              <strong>14:00–16:00 · Redes de Computadores</strong>
+              <small>João Ferreira · Lab. 03</small>
+            </div>
+            <span class="badge">Hoje</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Últimas presenças e notificações</h2>
+        <ul class="list">
+          <li>
+            <div>
+              <strong>04 Dez · Programação Web</strong>
+              <small>Presença confirmada às 08:02</small>
+            </div>
+            <span class="badge">Presente</span>
+          </li>
+          <li>
+            <div>
+              <strong>03 Dez · Base de Dados</strong>
+              <small>Presença confirmada às 10:16</small>
+            </div>
+            <span class="badge">Presente</span>
+          </li>
+          <li>
+            <div>
+              <strong>O seu horário foi actualizado</strong>
+              <small>Nova sala para a aula de Redes</small>
+            </div>
+            <span class="badge">Novo</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+</body>
+</html>
