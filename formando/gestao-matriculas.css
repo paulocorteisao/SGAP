@@ -1,0 +1,115 @@
+/* ===== Variáveis ===== */
+:root {
+  --blue: #0a8bff;
+  --green: #15803d;
+  --green-bg: #e9f7ee;
+  --text: #0b0b0f;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --bg: #f7f8fc;
+  --card: #ffffff;
+  --radius: 12px;
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { font: inherit; border: 0; background: none; cursor: pointer; color: inherit; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+h1 { font-size: 26px; font-weight: 600; }
+h2 { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+
+/* ===== Barra superior ===== */
+.topbar {
+  display: flex; align-items: center; gap: 16px;
+  height: 96px; padding: 0 28px;
+  background: #fff;
+}
+.topbar-title { font-size: 13px; font-weight: 500; }
+.topbar-right { margin-left: auto; display: flex; align-items: center; gap: 18px; }
+
+.search { display: flex; flex-direction: column; gap: 4px; margin-top: -4px; font-size: 11px; font-weight: 500; }
+.search input {
+  width: 216px; height: 42px; padding: 0 14px;
+  font: inherit; font-size: 13px; font-weight: 400;
+  border: 1px solid var(--border); border-radius: 8px;
+}
+.search input:focus { outline: 2px solid var(--blue); border-color: transparent; }
+
+.avatar { font-size: 13px; }
+.user { display: flex; flex-direction: column; font-size: 12px; }
+.user strong { font-weight: 600; }
+.user span { font-size: 11px; color: var(--muted); }
+
+/* ===== Conteúdo ===== */
+.content { padding: 28px; display: flex; flex-direction: column; gap: 24px; }
+.breadcrumb { font-size: 12px; color: var(--muted); }
+
+.page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.page-head h1 { margin-bottom: 6px; }
+
+.greeting { font-size: 18px; font-weight: 500; margin-top: -4px; }
+
+/* ===== Botões ===== */
+.btn {
+  display: flex; align-items: center;
+  padding: 12px 22px;
+  font-size: 13px; font-weight: 600; color: #fff;
+  background: var(--blue);
+  border-radius: 8px;
+}
+.btn:hover { filter: brightness(.95); }
+
+.btn-outline {
+  display: flex; align-items: center;
+  padding: 12px 22px;
+  font-size: 13px; font-weight: 600;
+  background: #fff;
+  border: 1px solid var(--border); border-radius: 8px;
+}
+.btn-outline:hover { background: #f3f4f6; }
+
+/* ===== Cartões ===== */
+.card { padding: 22px; background: var(--card); border-radius: var(--radius); }
+
+.stats { display: grid; gap: 16px; }
+.stats-3 { grid-template-columns: repeat(3, 1fr); }
+.stats-2 { grid-template-columns: repeat(2, 1fr); }
+
+.stat { display: flex; flex-direction: column; gap: 10px; padding: 18px; border: 1px solid var(--border); }
+.stat .label { font-size: 13px; color: #555; }
+.stat .value { font-size: 26px; font-weight: 600; line-height: 1; }
+.stat .good { font-size: 12px; color: var(--green); }
+
+/* ===== Próxima aula ===== */
+.next-class h2 { font-size: 15px; margin-bottom: 20px; }
+.next-title { font-size: 22px; font-weight: 600; margin-bottom: 14px; }
+.actions-row { display: flex; gap: 14px; margin-top: 22px; }
+
+/* ===== Listas (horário e notificações) ===== */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.list { display: flex; flex-direction: column; gap: 26px; margin-top: 8px; }
+.list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.list strong { display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.list small { font-size: 11px; color: var(--muted); }
+
+.badge {
+  padding: 6px 12px;
+  font-size: 12px; color: var(--green);
+  background: var(--green-bg);
+  border-radius: 99px;
+  white-space: nowrap;
+}
