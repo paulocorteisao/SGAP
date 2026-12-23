@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Aulas | SGAP</title>
+    <link rel="stylesheet" href="aula.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo">
+                <h2>SGAP</h2>
+                <span>GESTÃO ACADÉMICA</span>
+            </div>
+
+            <div class="menu">
+                <h4>PROFESSOR/FORMADOR</h4>
+                <nav>
+                    <a href="#">Visão geral</a>
+                    <a href="#">Minhas turmas</a>
+                    <a href="#">Meus horários</a>
+                    <a href="#" class="active">Minhas aulas</a>
+                    <a href="#">Chamadas</a>
+                    <a href="#">QR Code</a>
+                    <a href="#">Em tempo real</a>
+                    <a href="#">Histórico</a>
+                    <a href="#">Relatórios</a>
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+                <a href="#">O meu perfil</a>
+                <a href="#">Terminar sessão</a>
+            </div>
+        </aside>
+
+        <div class="workspace">
+            <header class="header">
+                <div class="header-left">
+                    <button id="toggleSidebar">☰</button>
+                    <span>Minhas</span>
+                </div>
+
+                <div class="header-right">
+                    <input type="search" placeholder="Pesquisar na plataforma...">
+                    <button>♧</button>
+                    <button>✉</button>
+
+                    <div class="user">
+                        <span>PM</span>
+                        <div>
+                            <strong>Paulo Mendes</strong>
+                            <small>Professor/Formador</small>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main">
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        Início / Formando / Minhas aulas
+    </div>
+    <!-- CABEÇALHO -->
+    <section class="page-heading">
+
+        <div>
+            <h1>Minhas aulas</h1>
+
+            <p>
+                Todas as minhas aulas atribuídas ao seu curso e horário.
+            </p>
+        </div>
+        <button class="btn-call">
+            Iniciar chamada
+        </button>
+    </section>
+    <!-- ÁREA DAS AULAS -->
+    <section class="lessons-container">
+
+        <h2>Aulas atribuídas</h2>
+
+        <!-- FILTROS -->
+        <div class="lessons-filters">
+            <div class="filter-group">
+                <label>Pesquisa</label>
+                <input type="search" id="searchLesson" placeholder="Pesquisar...">
+            </div>
+
+            <div class="filter-group">
+                <label>Período</label>
+
+                <select id="periodFilter">
+                    <option value="todos">Todos</option>
+                    <option value="manha">Manhã</option>
+                    <option value="tarde">Tarde</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Turma</label>
+
+                <select id="classFilter">
+                    <option value="todos">Todas</option>
+                    <option value="TI-03">TI-03</option>
+                    <option value="TI-06">TI-06</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Estado</label>
+                <select id="statusFilter">
+                    <option value="todos">Todos</option>
+                    <option value="em curso">Em curso</option>
+                    <option value="agendada">Agendada</option>
+                    <option value="concluida">Concluída</option>
+                </select>
+            </div>
+            <button class="btn-filter" id="filterLessons">
+                Filtrar
+            </button>
+            <button class="btn-clear" id="clearLessons">
+                Limpar
+            </button>
+        </div>
+        <!-- TABELA DE AULAS -->
+        <div class="table-container">
+            <table class="lessons-table">
+                <thead>
+                    <tr>
+                        <th>Disciplina</th>
+                        <th>Turma</th>
+                        <th>Data</th>
+                        <th>Horário</th>
+                        <th>Sala</th>
+                        <th>Estado</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lessonsBody">
+                    <tr>
+                        <td>Programação Web</td>
+                        <td>TI-03</td>
+                        <td>17 Dez 2026</td>
+                        <td>08:00-10:00</td>
+                        <td>Lab. 02</td>
+                        <td>
+                            <span class="lesson-status ongoing">
+                                Em curso
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="lesson-action">
+                                Chamada
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Programação Web</td>
+                        <td>TI-03</td>
+                        <td>17 Dez 2026</td>
+                        <td>10:00-12:00</td>
+                        <td>Lab. 02</td>
+                        <td>
+                            <span class="lesson-status scheduled">
+                                Agendada
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="lesson-action">
+                                Detalhes
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Sistemas de Informação</td>
+                        <td>TI-06</td>
+                        <td>16 Dez 2026</td>
+                        <td>14:00-16:00</td>
+                        <td>Lab. 01</td>
+                        <td>
+                            <span class="lesson-status scheduled">
+                                Agendada
+                            </span>
+                        </td>
+                        <td>
+                            <a href="#" class="lesson-action">
+                                Detalhes
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Programação Web</td>
+                        <td>TI-03</td>
+                        <td>15 Dez 2026</td>
+                        <td>08:00-10:00</td>
+                        <td>Lab. 03</td>
+                        <td>
+                            <span class="lesson-status completed">
+                                Concluída
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="lesson-action">
+                                Detalhes
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Programação Web</td>
+                        <td>TI-06</td>
+                        <td>13 Dez 2026</td>
+                        <td>10:00-12:00</td>
+                        <td>Lab. 02</td>
+
+                        <td>
+                            <span class="lesson-status completed">
+                                Concluída
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="lesson-action">
+                                Detalhes
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <!-- PAGINAÇÃO -->
+        <div class="pagination">
+            <span>1–5 de 24 aulas</span>
+            <div>
+                <button>Anterior</button>
+                <button class="current-page">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>Seguinte</button>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>
