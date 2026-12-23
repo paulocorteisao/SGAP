@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de disciplinas · Academia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/cadastro-disciplina.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="topbar-title">Cadastro de disciplinas</span>
+
+    <div class="topbar-right">
+      <label class="search">
+        <span>Pesquisa global</span>
+        <input type="search" placeholder="Pesquisar na plataforma...">
+      </label>
+      <button class="icon-btn" aria-label="Notificações">
+        <svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>
+      </button>
+      <span class="avatar">MS</span>
+      <div class="user">
+        <strong>Maria Silva</strong>
+        <span>Administrador ⌄</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <div class="page-head">
+      <div>
+        <h1>Cadastro de disciplinas</h1>
+        <p class="muted">Organize a instituição com informação sempre à mão.</p>
+      </div>
+      <a href="disciplinas.html" class="btn-outline">Voltar à listagem</a>
+    </div>
+
+    <section class="card">
+      <h2>Dados da disciplina</h2>
+      <p class="muted small form-intro">Preencha os campos obrigatórios para criar uma nova disciplina.</p>
+
+      <form class="form-grid">
+        <label class="field">
+          <span>Nome da disciplina *</span>
+          <input type="text" placeholder="Ex.: Programação Web" required>
+        </label>
+        <label class="field">
+          <span>Código *</span>
+          <input type="text" placeholder="Ex.: PW-101" required>
+        </label>
+
+        <label class="field">
+          <span>Curso associado *</span>
+          <select required>
+            <option>Téc. Informática</option>
+            <option>Gestão Empresarial</option>
+            <option>Electricidade Industrial</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Carga horária *</span>
+          <input type="text" placeholder="Ex.: 120 h" required>
+        </label>
+
+        <label class="field">
+          <span>Professor responsável *</span>
+          <select required>
+            <option>Paulo Mendes</option>
+            <option>Sofia Almeida</option>
+            <option>João Ferreira</option>
+            <option>Teresa Matos</option>
+            <option>Luís Miguel</option>
+            <option>Helena Cruz</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Estado *</span>
+          <select required>
+            <option>Activa</option>
+            <option>Inactiva</option>
+          </select>
+        </label>
+
+        <label class="field field-full">
+          <span>Descrição</span>
+          <input type="text" placeholder="Breve descrição dos conteúdos da disciplina.">
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Guardar</button>
+          <a href="disciplinas.html" class="btn-outline">Cancelar</a>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Validação e retorno</h2>
+      <p class="msg success">✓ Disciplina criada com sucesso.</p>
+      <p class="msg error">× Este código já está registado. Utilize outro código.</p>
+    </section>
+  </main>
+
+</body>
+</html>
